@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(231, 231, 221) ;
+    
+}
+div{
+    border: 3px solid;
+    border-style: solid 15px;
+    border-color: rgb(100, 133, 155);
+    padding: 50px;
+    margin-top: 50px;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+p{
+    font-family: sans-serif; size: 75px; color: rgb(102, 100, 100);
+}
+
+h1{
+    font-family: sans-serif; size: 75px; text-decoration-line: underline; color: rgb(102, 100, 100);
+}
+
+h4{
+    font-family: 'Courier New', Courier, monospace; size: 75px; text-decoration-line: underline; color: rgb(102, 100, 100);
+}
